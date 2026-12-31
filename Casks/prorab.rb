@@ -1,6 +1,6 @@
 cask "prorab" do
-  version "0.5.2"
-  sha256 "13d1f8e4fc1b8da88fb78ecdaaf91bc2fa63c22302988d88f2837d6dd73b539d"
+  version "0.6.0"
+  sha256 "d57dfc0b3c50093958dbc97401a9a5c34363ba3feb25fa084268ae07f264a0bc"
 
   url "https://github.com/s-mage/prorab/releases/download/v#{version}/Prorab-v#{version}-macos-arm64.zip"
   name "Prorab"
